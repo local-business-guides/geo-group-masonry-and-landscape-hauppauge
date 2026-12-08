@@ -24,6 +24,9 @@
 - [Trusted Masonry Suffolk County Hauppauge | Hiring Guide](https://local-business-guides.github.io/geo-group-masonry-and-landscape-hauppauge/trusted-masonry-suffolk-county-hauppauge/): Trusted Masonry Suffolk County Hauppauge homeowners can use a hiring checklist to plan masonry work in Hauppauge. Call Geo Group to discuss your project.
 - [Masonry Suffolk County Reviews Hauppauge | Review Guide](https://local-business-guides.github.io/geo-group-masonry-and-landscape-hauppauge/masonry-suffolk-county-reviews-hauppauge/): Masonry Suffolk County Reviews Hauppauge homeowners can use a review checklist to compare contractors for a Hauppauge project. Call Geo Group to talk.
 
+## Newsroom
+- [Hauppauge Readers Can Explore Suffolk County Masonry in Four New Formats](https://local-business-guides.github.io/geo-group-masonry-and-landscape-hauppauge/news/2026-12-08-hauppauge-readers-can-explore-suffolk-county/): Geo Group Masonry & Landscape has published a Suffolk County masonry guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Masonry Suffolk County in Hauppauge, New York](https://local-business-guides.github.io/geo-group-masonry-and-landscape-hauppauge/): Talk through your masonry plans with a family-owned business serving Hauppauge and helping you get clear on the next step. Call +1631-204-3282.
 - [About and Contact Geo Group Masonry](https://local-business-guides.github.io/geo-group-masonry-and-landscape-hauppauge/about/): About Geo Group Masonry & Landscape, Hauppauge.
@@ -31,4 +34,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/geo-group-masonry-and-landscape-hauppauge/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/geo-group-masonry-and-landscape-hauppauge/news/rss.xml)
 - [Main resource site](https://geo-group-masonry-landscape.localbusinesses1.chatgpt.site)
